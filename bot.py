@@ -9,7 +9,7 @@ import threading
 users_db = {}
 
 # --- BOT SETUP ---
-bot = commands.Bot(command_prefix="/", intents=discord.Intents.all())
+bot = commands.Bot(command_prefix="/", intents=discord.Intents.all(), help_command=None)
 
 @bot.event
 async def on_ready():
@@ -17,7 +17,7 @@ async def on_ready():
 
 # --- HELP PANEL ---
 @bot.command()
-async def help(ctx):
+async def nexaff_help(ctx):
     """NEXAFF Help Panel"""
     embed = discord.Embed(
         title="🔥 NEXAFF - HELP PANEL",
